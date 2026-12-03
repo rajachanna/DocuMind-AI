@@ -1,0 +1,52 @@
+NORTHSTAR STUDIO — FICTIONAL BUSINESS EXPANSION BRIEF
+Document ID: NS-PLAN-2026-014
+Prepared: 14 November 2026
+Confidentiality: Fictional portfolio sample — no real customer data
+
+1. EXECUTIVE SUMMARY
+Northstar Studio is a fictional direct-to-consumer home and lifestyle brand. The company is evaluating a controlled expansion into Australia and the United Kingdom during the first half of 2027. The proposed launch budget is USD 185,000. The management team wants to validate demand before committing to a permanent warehouse or long-term advertising contracts.
+
+2. KEY DATES AND MILESTONES
+The internal decision meeting is scheduled for 12 January 2027.
+The pilot storefront should be ready by 8 February 2027.
+The first customer acquisition experiment is planned to begin on 15 February 2027.
+The initial 30-day pilot review is scheduled for 17 March 2027.
+The go/no-go decision for a wider launch is expected by 31 March 2027.
+A final expansion review is scheduled for 15 June 2027.
+
+3. BUDGET AND COMMERCIAL TARGETS
+The proposed launch budget is USD 185,000.
+The paid media test allocation is USD 42,000.
+The initial logistics and fulfilment reserve is USD 28,500.
+The website and integration budget is USD 19,500.
+The customer support and localization budget is USD 16,000.
+The remaining amount is reserved for inventory, tax, contingency and operating expenses.
+The pilot target is 1,200 qualified orders within 30 days, with a target contribution margin of at least 22 percent. These figures are planning assumptions, not forecasts or guarantees.
+
+4. RESPONSIBILITIES
+Maya Chen, Operations Lead, owns supplier onboarding, inventory planning and fulfilment readiness.
+Oliver Grant, Growth Lead, owns campaign planning, attribution and acquisition experiments.
+Aisha Rahman, Finance Lead, owns budget control, tax review and weekly cash reporting.
+Daniel Brooks, Product Lead, owns storefront localization, analytics events and checkout quality.
+The executive sponsor is Elena Morris.
+
+5. KEY RISKS
+Supplier lead times may exceed the pilot schedule. Operations must confirm production capacity and obtain written dispatch dates before inventory is committed.
+Advertising costs may rise above the test allocation. Growth must use daily spend limits and stop campaigns when acquisition costs exceed the approved threshold.
+Cross-border duties and tax treatment remain subject to professional review. Finance must confirm local obligations before accepting orders.
+Returns and delivery delays could reduce contribution margin. The pilot must measure return rates, delivery performance and support volume.
+Customer data must be handled according to applicable privacy requirements. No personal customer records are included in this sample.
+
+6. OPEN QUESTIONS
+Which supplier has confirmed production capacity for the pilot?
+Has the finance team completed the Australia and UK tax review?
+What minimum delivery service level will be promised to customers?
+Which event definitions will be used to reconcile storefront orders with the warehouse system?
+Who has authority to approve a budget variance above five percent?
+
+7. CONTACTS
+Operations: maya.chen@example.test
+Growth: oliver.grant@example.test
+Finance: aisha.rahman@example.test
+Product: daniel.brooks@example.test
+Website: https://northstar.example.test

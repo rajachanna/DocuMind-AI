@@ -1,0 +1,45 @@
+NORTHSTAR STUDIO — FICTIONAL LEADERSHIP MEETING NOTES
+Meeting reference: NS-MTG-2026-021
+Meeting date: 20 November 2026
+Attendees: Maya Chen, Oliver Grant, Aisha Rahman, Daniel Brooks, Elena Morris
+Portfolio sample only. All people, company details and figures are fictional.
+
+DECISIONS
+The leadership team agreed to keep the Australia and United Kingdom expansion as a limited pilot rather than a full commercial launch.
+The approved planning ceiling remains USD 185,000, subject to finance sign-off before commitments are made.
+The team will not sign a long-term warehouse contract during the first 30-day pilot.
+The first pilot review will take place on 17 March 2027. The go/no-go decision remains scheduled for 31 March 2027.
+Any unplanned expense above five percent of an approved category requires written approval from Elena Morris and Aisha Rahman.
+
+ACTION ITEMS
+Maya Chen will obtain written supplier lead times and dispatch commitments by 18 December 2026.
+Oliver Grant will prepare three controlled acquisition experiments and a daily spend-stop rule by 5 January 2027.
+Aisha Rahman will complete the Australia and UK tax and duties review by 8 January 2027.
+Daniel Brooks will document checkout analytics events, order reconciliation identifiers and localized checkout acceptance criteria by 12 January 2027.
+Maya Chen and Daniel Brooks will run a test order reconciliation between the storefront and the sample warehouse ledger before the pilot opens.
+
+RISKS AND DEPENDENCIES
+Supplier capacity has not yet been confirmed in writing. The pilot must not promise delivery dates until operations receives supplier confirmation.
+The finance review is still open. Cross-border tax, duties and refund treatment require qualified local advice.
+The pilot needs a shared order identifier between storefront and warehouse records to prevent duplicate processing.
+Campaigns must be paused if acquisition cost exceeds the agreed test threshold for two consecutive reporting periods.
+Support coverage and localized returns instructions must be ready before paid campaigns begin.
+
+SUCCESS MEASURES
+Pilot target: 1,200 qualified orders over the first 30 days.
+Target contribution margin: at least 22 percent, measured after variable fulfillment and acquisition costs.
+Track order-to-dispatch time, delivery exceptions, return rate, refund rate, support contacts per order and duplicate-order incidents.
+The metrics are management targets for a fictional planning exercise, not a performance forecast.
+
+OPEN QUESTIONS
+Which supplier can provide the earliest confirmed dispatch date?
+Who is responsible for approving a pause to paid acquisition outside normal business hours?
+What is the agreed process for late, duplicate or amended storefront webhooks?
+Which team member owns the final reconciliation report for the 17 March 2027 review?
+
+CONTACTS
+Maya Chen: maya.chen@example.test
+Oliver Grant: oliver.grant@example.test
+Aisha Rahman: aisha.rahman@example.test
+Daniel Brooks: daniel.brooks@example.test
+Executive sponsor: Elena Morris

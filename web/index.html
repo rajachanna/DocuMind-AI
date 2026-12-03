@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10182a">
+<meta name="description" content="DocuMind AI turns your business files into a searchable knowledge workspace with document-grounded answers, summaries and structured extraction.">
+<title>DocuMind AI — Your knowledge, connected</title><link rel="icon" type="image/svg+xml" href="./favicon.svg"><link rel="stylesheet" href="./styles.css"><script src="./app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+ <a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M9 7h12l7 7v15H9z"/><path d="M21 7v8h7M13 20h11M13 24h8"/></svg></span><span><strong>documind<span>AI</span></strong><small>DOCUMENT INTELLIGENCE</small></span></a>
+ <div class="workspace-switch"><span class="workspace-avatar">N</span><span><b>NextGen Workspace</b><small>Personal knowledge base</small></span><span class="chevron">⌄</span></div>
+ <div class="nav-label">WORKSPACE</div>
+ <nav class="main-nav" aria-label="Main navigation">
+  <button class="nav-item active" data-view="overview"><span>▦</span> Overview</button>
+  <button class="nav-item" data-view="library"><span>▤</span> Document library <i id="nav-doc-count">0</i></button>
+  <button class="nav-item" data-view="ask"><span>✧</span> Ask your documents</button>
+  <button class="nav-item" data-view="compare"><span>⇄</span> Compare documents</button>
+ </nav>
+ <div class="nav-label nav-label-gap">TOOLS</div>
+ <nav><button class="nav-item" data-view="search"><span>⌕</span> Smart search</button><button class="nav-item" data-view="settings"><span>⚙</span> AI & settings</button></nav>
+ <div class="sidebar-spacer"></div>
+ <div class="privacy-card"><span class="privacy-icon">◈</span><b>Your files stay yours.</b><p>Documents are processed by your local DocuMind server. Nothing is sent to an AI provider unless you configure one.</p><span class="privacy-status"><i></i> LOCAL-FIRST MODE</span></div>
+ <div class="sidebar-footer"><span class="avatar">NG</span><span><b>NextGen Tech Solutions</b><small>DocuMind AI · v0.1.0</small></span><span class="more">···</span></div>
+</aside>
+<div class="main-shell">
+<header class="topbar"><div class="crumb"><span>Workspace</span><span class="slash">/</span><b id="crumb-current">Overview</b></div><div class="top-actions"><span class="server-state" id="server-state"><i></i> Checking server</span><button class="top-upload" data-action="upload"><span>＋</span> Upload documents</button></div></header>
+<main>
+<section class="view active" id="view-overview">
+ <div class="hero">
+  <div class="hero-content"><span class="eyebrow"><span class="eyebrow-dot"></span> YOUR INTELLIGENT KNOWLEDGE WORKSPACE</span><h1>Your knowledge.<br><em>All connected.</em></h1><p>Turn scattered business files into answers, insights and decisions. Upload once. Search everything. Ask better questions.</p>
+   <div class="hero-actions"><button class="btn btn-light" data-action="upload">Upload your files <span>↗</span></button><button class="btn btn-outline" data-action="sample">Explore sample workspace</button></div>
+   <div class="hero-meta"><span>✦ PDF · Word · Excel · PowerPoint</span><span>·</span><span>Local-first processing</span></div>
+  </div>
+  <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div><div class="core"><span>✧</span><b>DOCUMIND</b><small>KNOWLEDGE ENGINE</small></div><div class="float-card card-pdf"><span class="file-pdf">PDF</span><span><b>Business brief</b><small>Indexed · 12 chunks</small></span><i>✓</i></div><div class="float-card card-ai"><span class="ai-symbol">✦</span><span><b>Answer found</b><small>3 source citations</small></span></div><span class="sparkle sp-one">✧</span><span class="sparkle sp-two">✦</span></div>
+ </div>
+ <div class="notice"><span class="notice-icon">i</span><p><b>Private by design.</b> Uploaded text is stored in your local database. An external language model is used only if you configure a provider in the server environment. Scanned PDFs require OCR before their text can be searched.</p><span class="notice-tag">LOCAL-FIRST</span></div>
+ <div class="section-title"><div><h2>Your workspace at a glance</h2><p>A clear view of the knowledge you've brought together</p></div><span class="refresh-label" id="last-updated">LIVE WORKSPACE</span></div>
+ <div class="stats-grid">
+  <article class="stat-card"><div class="stat-heading"><span>Documents indexed</span><span class="stat-icon icon-violet">▤</span></div><b id="stat-docs">0</b><small><i class="stat-dot"></i> Searchable in your library</small></article>
+  <article class="stat-card"><div class="stat-heading"><span>Knowledge chunks</span><span class="stat-icon icon-blue">◫</span></div><b id="stat-chunks">0</b><small><i class="stat-dot blue-dot"></i> Indexed text segments</small></article>
+  <article class="stat-card"><div class="stat-heading"><span>Source file sizes</span><span class="stat-icon icon-mint">◈</span></div><b id="stat-storage">0 KB</b><small><i class="stat-dot mint-dot"></i> Upload sizes · binaries not retained</small></article>
+  <article class="stat-card"><div class="stat-heading"><span>File formats</span><span class="stat-icon icon-orange">▧</span></div><b id="stat-formats">0</b><small><i class="stat-dot orange-dot"></i> Different types in library</small></article>
+ </div>
+ <div class="content-grid">
+  <article class="panel upload-panel"><div class="panel-head"><div><h3>Bring your knowledge in</h3><p>Drop files here or browse your computer</p></div><span class="panel-icon">↥</span></div>
+   <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose files to upload"><div class="upload-graphic"><span>↑</span><i>✧</i></div><b>Drag and drop your files here</b><p>or <button type="button" class="inline-link" data-action="upload">browse files</button> from your device</p><small>PDF, DOCX, XLSX, PPTX, CSV, TXT, MD · Max 20 MB each</small></div>
+   <div class="upload-progress" id="upload-progress" hidden><span class="spinner"></span><span id="upload-progress-text">Processing your files…</span></div>
+   <div class="supported-row"><span>SUPPORTED FORMATS</span><div class="format-icons"><i class="fmt pdf">PDF</i><i class="fmt word">DOC</i><i class="fmt excel">XLS</i><i class="fmt ppt">PPT</i><i class="fmt text">TXT</i></div></div>
+  </article>
+  <article class="panel ask-panel"><div class="panel-head"><div><h3>Ask your knowledge</h3><p>Get answers grounded in your documents</p></div><span class="ai-badge">✦ AI ASSISTANT</span></div>
+   <div class="ask-preview"><span class="assistant-avatar">✧</span><div><b>What would you like to know?</b><p>Ask a question across your uploaded files. Answers include source references so you can verify the details.</p></div></div>
+   <div class="prompt-chips"><button data-prompt="What are the most important dates and deadlines?">Key dates & deadlines</button><button data-prompt="Summarize the main business risks.">Main business risks</button></div>
+   <form id="quick-ask-form" class="quick-ask"><input id="quick-question" type="text" placeholder="Ask anything about your files…" minlength="3" maxlength="2000" required><button type="submit" aria-label="Ask question">↑</button></form><div class="ask-foot"><span>↳ Answers cite the source documents</span><span id="llm-mode">Retrieval ready</span></div>
+  </article>
+ </div>
+ <div class="bottom-grid">
+  <article class="panel library-panel"><div class="panel-head"><div><h3>Recently added</h3><p>Your latest documents in one place</p></div><button class="panel-link" data-view="library">View library ↗</button></div><div id="recent-documents" class="document-list"><div class="empty-state"><span>▤</span><b>Your library is ready</b><p>Upload a PDF, spreadsheet or document to get started.</p></div></div></article>
+  <article class="panel workflow-panel"><div class="panel-head"><div><h3>From files to clarity</h3><p>One workspace. Multiple ways to think.</p></div><span class="workflow-spark">✦</span></div>
+   <button class="workflow-row" data-view="search"><span class="workflow-icon violet-bg">⌕</span><span><b>Find anything</b><small>Search across every indexed document</small></span><span>↗</span></button>
+   <button class="workflow-row" data-view="compare"><span class="workflow-icon blue-bg">⇄</span><span><b>Compare files</b><small>Spot shared and unique information</small></span><span>↗</span></button>
+   <button class="workflow-row" data-view="library"><span class="workflow-icon mint-bg">⌗</span><span><b>Extract key details</b><small>Find dates, contacts, amounts and IDs</small></span><span>↗</span></button>
+  </article>
+ </div>
+ <footer class="footer">Made for clearer thinking by <b>NextGen Tech Solutions</b><span>·</span><a href="https://github.com/rajachanna/DocuMind-AI" target="_blank" rel="noopener noreferrer">Open source on GitHub ↗</a></footer>
+</section>
+
+<section class="view" id="view-library">
+ <div class="page-title"><div><span class="eyebrow dark">YOUR KNOWLEDGE BASE</span><h1>Document library</h1><p>Every file you upload becomes searchable, chunked knowledge with source locations.</p></div><button class="btn btn-primary" data-action="upload">＋ Upload documents</button></div>
+ <div class="library-toolbar"><div class="library-count"><b id="library-count">0 documents</b><span>·</span><span>Local workspace</span></div><label class="searchbox"><span>⌕</span><input id="library-filter" type="search" placeholder="Search your library…" aria-label="Filter documents"></label><button class="btn btn-secondary" data-action="compare-selected">⇄ Compare selected <span id="selected-count">(0)</span></button></div>
+ <div class="library-table panel"><div class="table-head"><span>DOCUMENT</span><span>TYPE</span><span>SIZE</span><span>INDEXED CONTENT</span><span>ADDED</span><span>ACTIONS</span></div><div id="library-documents"><div class="empty-state"><span>▤</span><b>No documents yet</b><p>Upload files to create your searchable knowledge base.</p><button class="btn btn-primary" data-action="upload">Upload your first file</button></div></div></div>
+</section>
+
+<section class="view" id="view-ask">
+ <div class="page-title"><div><span class="eyebrow dark">RETRIEVAL-GROUNDED Q&A</span><h1>Ask your documents.</h1><p>Ask in natural language. DocuMind retrieves relevant passages and can generate a cited answer when an LLM is configured.</p></div><span class="mode-pill" id="ask-mode-pill">LOCAL RETRIEVAL</span></div>
+ <div class="ask-layout"><div class="panel chat-panel"><div class="chat-heading"><span class="assistant-avatar large">✧</span><div><b>DocuMind Assistant</b><small><i></i> Your document knowledge, ready</small></div><button id="clear-chat" class="icon-button" title="Clear conversation">↻</button></div>
+  <div id="chat-messages" class="chat-messages"><div class="welcome-message"><div class="welcome-orb">✦</div><h3>Ask a better question.</h3><p>I'll search your uploaded documents and show the exact passages behind the answer.</p><div class="suggestion-list"><button data-prompt="What are the key decisions in these documents?">What are the key decisions?</button><button data-prompt="Which dates, deadlines and milestones are mentioned?">Find dates and deadlines</button><button data-prompt="What risks or unresolved issues are described?">Identify risks and open issues</button></div></div></div>
+  <form id="chat-form" class="chat-composer"><textarea id="chat-question" rows="2" maxlength="2000" placeholder="Ask a question about your documents…" required></textarea><div class="composer-bottom"><span>↳ Grounded answers include source citations</span><button class="btn btn-primary" type="submit">Ask DocuMind <span>↑</span></button></div></form>
+ </div><aside class="ask-sidebar"><div class="panel scope-panel"><h3>Search scope</h3><p>Choose which documents can be used as evidence.</p><label><input type="radio" name="ask-scope" value="all" checked> All documents</label><label><input type="radio" name="ask-scope" value="selected"> Selected documents only</label><div id="scope-documents" class="scope-docs"></div></div><div class="panel explain-panel"><span>✧</span><b>Evidence, not guesswork.</b><p>Answers are grounded in retrieved passages. Each source includes a filename and page, slide, row or paragraph location.</p></div></aside></div>
+</section>
+
+<section class="view" id="view-search">
+ <div class="page-title"><div><span class="eyebrow dark">KNOWLEDGE DISCOVERY</span><h1>Find the exact detail.</h1><p>Search your indexed documents with BM25 relevance ranking and inspect the matching source passages.</p></div><span class="mode-pill">BM25 SEARCH</span></div>
+ <form id="search-form" class="search-hero"><span>⌕</span><input id="search-query" placeholder="Try a name, date, contract clause or keyword…" minlength="2" maxlength="1000" required><button class="btn btn-primary" type="submit">Search library <span>→</span></button></form>
+ <div id="search-meta" class="search-meta">Search results will appear here.</div><div id="search-results" class="search-results"><div class="empty-state"><span>⌕</span><b>Your knowledge is waiting</b><p>Search for a phrase or keyword across every indexed file.</p></div></div>
+</section>
+
+<section class="view" id="view-compare">
+ <div class="page-title"><div><span class="eyebrow dark">CROSS-DOCUMENT ANALYSIS</span><h1>See how documents connect.</h1><p>Compare shared keywords, unique terms and extractive summaries across multiple files.</p></div><span class="mode-pill">LEXICAL COMPARISON</span></div>
+ <div class="panel compare-select"><div class="panel-head"><div><h3>Choose documents</h3><p>Select 2–6 files to compare their extracted content.</p></div><span class="count-chip" id="compare-selected-count">0 selected</span></div><div id="compare-documents" class="compare-documents"><div class="empty-state"><span>⇄</span><b>Add documents to compare</b><p>Upload at least two documents to get started.</p></div></div><div class="compare-action"><span id="compare-hint">Select between 2 and 6 documents.</span><button class="btn btn-primary" id="run-compare" disabled>Compare documents <span>→</span></button></div></div>
+ <div id="compare-results" class="compare-results"></div>
+</section>
+
+<section class="view" id="view-settings">
+ <div class="page-title"><div><span class="eyebrow dark">WORKSPACE CONFIGURATION</span><h1>Private by default. Flexible by design.</h1><p>DocuMind runs locally. Connect a compatible language model only when you choose to.</p></div></div>
+ <div class="settings-grid">
+  <article class="panel setting-card"><span class="setting-icon violet-bg">⌘</span><h3>Local document processing</h3><p>Files are extracted and indexed by the Python server. Text and chunk metadata live in your local SQLite database.</p><span class="setting-status good">✓ Available in this installation</span></article>
+  <article class="panel setting-card"><span class="setting-icon blue-bg">⌕</span><h3>BM25 knowledge retrieval</h3><p>Keyword-based ranking helps find relevant passages with document and page-level source references.</p><span class="setting-status good">✓ Available in this installation</span></article>
+  <article class="panel setting-card"><span class="setting-icon mint-bg">✦</span><h3>LLM answer generation</h3><p>Optional OpenAI-compatible chat-completions provider. Configure its endpoint, model and API key on the server, never in browser code.</p><span class="setting-status" id="llm-setting-status">Checking configuration…</span></article>
+  <article class="panel setting-card"><span class="setting-icon orange-bg">◈</span><h3>OCR and vector embeddings</h3><p>Scanned-PDF OCR and dense semantic vector search are planned extensions, not currently implemented.</p><span class="setting-status pending">○ Not included in v0.1.0</span></article>
+ </div>
+ <div class="panel privacy-panel"><div><span class="eyebrow dark">SECURITY & DATA</span><h3>Know where your information goes.</h3><p>Local processing does not send content to an external AI provider. If you configure an LLM, retrieved excerpts and your question are sent to that provider for generation. Use only documents you're authorized to process. The development server is not hardened for public internet exposure.</p></div><div class="privacy-facts"><span><b>20 MB</b><small>Max upload size</small></span><span><b>100</b><small>Library document limit</small></span><span><b>7 types</b><small>Supported formats</small></span></div></div>
+</section>
+<input id="file-input" type="file" accept=".pdf,.docx,.xlsx,.pptx,.csv,.txt,.md" multiple hidden>
+</main>
+</div></div>
+
+<div class="modal-backdrop" id="modal-backdrop" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-header"><div><span class="eyebrow dark" id="modal-eyebrow">DOCUMENT DETAIL</span><h2 id="modal-title">Document preview</h2></div><button class="icon-button" id="modal-close" aria-label="Close">×</button></div><div id="modal-body" class="modal-body"></div></div></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body></html>
