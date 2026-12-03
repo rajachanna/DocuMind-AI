@@ -4,6 +4,8 @@
 
 [Open the repository](https://github.com/rajachanna/DocuMind-AI) · [NextGen Tech Solutions](https://nextgentechdev.com)
 
+[**Live sample preview**](https://rajachanna.github.io/DocuMind-AI/) — fictional documents and browser-only preview; run the Python server for real uploads and indexing.
+
 ![DocuMind AI dashboard](docs/dashboard-desktop.png)
 
 > **Honest capability note:** DocuMind v0.1.0 extracts and indexes text from PDFs, Word, Excel, PowerPoint, CSV, TXT and Markdown. It uses BM25 lexical retrieval and source-located excerpts by default. Generated LLM answers are optional and require a configured compatible provider. The built-in summary and field extraction are extractive/pattern-based, not generative AI. Scanned-PDF OCR and dense vector embeddings are not implemented in this version.
