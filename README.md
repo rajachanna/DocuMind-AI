@@ -146,3 +146,9 @@ The GitHub Pages preview uses two clearly fictional sample documents and browser
 MIT — see LICENSE.
 
 **Built by NextGen Tech Solutions.**
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
